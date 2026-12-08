@@ -1,0 +1,5003 @@
+[
+ {
+  "id": "DEMO",
+  "msisdn": "0551237788",
+  "cancel_day": -10,
+  "profile": "heavy",
+  "tenure_years": 7.5,
+  "premium": false,
+  "plan": "postpaid",
+  "demo": true,
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N001",
+  "msisdn": "0561399869",
+  "cancel_day": -30,
+  "profile": "heavy",
+  "tenure_years": 16.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N002",
+  "msisdn": "0546940372",
+  "cancel_day": -97,
+  "profile": "light",
+  "tenure_years": 7.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-26"
+ },
+ {
+  "id": "N003",
+  "msisdn": "0589711009",
+  "cancel_day": -34,
+  "profile": "updating",
+  "tenure_years": 14.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-28"
+ },
+ {
+  "id": "N004",
+  "msisdn": "0502848525",
+  "cancel_day": -30,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N005",
+  "msisdn": "0550874074",
+  "cancel_day": -98,
+  "profile": "heavy",
+  "tenure_years": 15.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-25"
+ },
+ {
+  "id": "N006",
+  "msisdn": "0542256821",
+  "cancel_day": -96,
+  "profile": "updating",
+  "tenure_years": 13.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-27"
+ },
+ {
+  "id": "N007",
+  "msisdn": "0580005555",
+  "cancel_day": -83,
+  "profile": "clean",
+  "tenure_years": 3.2,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-09"
+ },
+ {
+  "id": "N008",
+  "msisdn": "0583446119",
+  "cancel_day": -33,
+  "profile": "updating",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-29"
+ },
+ {
+  "id": "N009",
+  "msisdn": "0505917326",
+  "cancel_day": -95,
+  "profile": "clean",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N010",
+  "msisdn": "0538909584",
+  "cancel_day": -96,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-27"
+ },
+ {
+  "id": "N011",
+  "msisdn": "0543368081",
+  "cancel_day": -21,
+  "profile": "updating",
+  "tenure_years": 1.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N012",
+  "msisdn": "0548476320",
+  "cancel_day": -76,
+  "profile": "heavy",
+  "tenure_years": 1.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N013",
+  "msisdn": "0546696104",
+  "cancel_day": -65,
+  "profile": "debt",
+  "tenure_years": 4.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-27"
+ },
+ {
+  "id": "N014",
+  "msisdn": "0546485062",
+  "cancel_day": -100,
+  "profile": "heavy",
+  "tenure_years": 4.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-23"
+ },
+ {
+  "id": "N015",
+  "msisdn": "0500254707",
+  "cancel_day": -24,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-07"
+ },
+ {
+  "id": "N016",
+  "msisdn": "0568370811",
+  "cancel_day": -98,
+  "profile": "updating",
+  "tenure_years": 3.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-25"
+ },
+ {
+  "id": "N017",
+  "msisdn": "0537198768",
+  "cancel_day": -65,
+  "profile": "updating",
+  "tenure_years": 2.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-27"
+ },
+ {
+  "id": "N018",
+  "msisdn": "0558688596",
+  "cancel_day": -37,
+  "profile": "updating",
+  "tenure_years": 6.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N019",
+  "msisdn": "0556660000",
+  "cancel_day": -23,
+  "profile": "heavy",
+  "tenure_years": 7.0,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-08"
+ },
+ {
+  "id": "N020",
+  "msisdn": "0555483574",
+  "cancel_day": -95,
+  "profile": "updating",
+  "tenure_years": 13.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N021",
+  "msisdn": "0535580964",
+  "cancel_day": -37,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N022",
+  "msisdn": "0560363105",
+  "cancel_day": -25,
+  "profile": "updating",
+  "tenure_years": 13.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-06"
+ },
+ {
+  "id": "N023",
+  "msisdn": "0503500340",
+  "cancel_day": -73,
+  "profile": "debt",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N024",
+  "msisdn": "0597032183",
+  "cancel_day": -41,
+  "profile": "heavy",
+  "tenure_years": 2.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-21"
+ },
+ {
+  "id": "N025",
+  "msisdn": "0546186494",
+  "cancel_day": -60,
+  "profile": "light",
+  "tenure_years": 14.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-02"
+ },
+ {
+  "id": "N026",
+  "msisdn": "0599025692",
+  "cancel_day": -14,
+  "profile": "light",
+  "tenure_years": 5.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N027",
+  "msisdn": "0560306357",
+  "cancel_day": -67,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-25"
+ },
+ {
+  "id": "N028",
+  "msisdn": "0545453773",
+  "cancel_day": -28,
+  "profile": "updating",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-03"
+ },
+ {
+  "id": "N029",
+  "msisdn": "0595661544",
+  "cancel_day": -22,
+  "profile": "clean",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-09"
+ },
+ {
+  "id": "N030",
+  "msisdn": "0507389922",
+  "cancel_day": -10,
+  "profile": "heavy",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N031",
+  "msisdn": "0580006666",
+  "cancel_day": -12,
+  "profile": "clean",
+  "tenure_years": 1.0,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-19"
+ },
+ {
+  "id": "N032",
+  "msisdn": "0554941233",
+  "cancel_day": -38,
+  "profile": "updating",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-24"
+ },
+ {
+  "id": "N033",
+  "msisdn": "0541682617",
+  "cancel_day": -41,
+  "profile": "clean",
+  "tenure_years": 3.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-21"
+ },
+ {
+  "id": "N034",
+  "msisdn": "0567221457",
+  "cancel_day": -96,
+  "profile": "light",
+  "tenure_years": 11.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-27"
+ },
+ {
+  "id": "N035",
+  "msisdn": "0500009999",
+  "cancel_day": -98,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-25"
+ },
+ {
+  "id": "N036",
+  "msisdn": "0539946690",
+  "cancel_day": -87,
+  "profile": "updating",
+  "tenure_years": 17.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N037",
+  "msisdn": "0505550000",
+  "cancel_day": -56,
+  "profile": "updating",
+  "tenure_years": 4.8,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-06"
+ },
+ {
+  "id": "N038",
+  "msisdn": "0569229673",
+  "cancel_day": -90,
+  "profile": "light",
+  "tenure_years": 12.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-02"
+ },
+ {
+  "id": "N039",
+  "msisdn": "0550008888",
+  "cancel_day": -81,
+  "profile": "clean",
+  "tenure_years": 5.7,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N040",
+  "msisdn": "0536473040",
+  "cancel_day": -86,
+  "profile": "debt",
+  "tenure_years": 7.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-06"
+ },
+ {
+  "id": "N041",
+  "msisdn": "0543338069",
+  "cancel_day": -73,
+  "profile": "debt",
+  "tenure_years": 3.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N042",
+  "msisdn": "0536652869",
+  "cancel_day": -21,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N043",
+  "msisdn": "0539429909",
+  "cancel_day": -17,
+  "profile": "heavy",
+  "tenure_years": 7.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-14"
+ },
+ {
+  "id": "N044",
+  "msisdn": "0550005555",
+  "cancel_day": -29,
+  "profile": "clean",
+  "tenure_years": 14.5,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-02"
+ },
+ {
+  "id": "N045",
+  "msisdn": "0539790530",
+  "cancel_day": -67,
+  "profile": "heavy",
+  "tenure_years": 1.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-25"
+ },
+ {
+  "id": "N046",
+  "msisdn": "0505444927",
+  "cancel_day": -70,
+  "profile": "updating",
+  "tenure_years": 6.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-22"
+ },
+ {
+  "id": "N047",
+  "msisdn": "0532380654",
+  "cancel_day": -16,
+  "profile": "light",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N048",
+  "msisdn": "0599937141",
+  "cancel_day": -13,
+  "profile": "heavy",
+  "tenure_years": 3.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N049",
+  "msisdn": "0503701099",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N050",
+  "msisdn": "0560663067",
+  "cancel_day": -87,
+  "profile": "light",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N051",
+  "msisdn": "0542573161",
+  "cancel_day": -54,
+  "profile": "clean",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-08"
+ },
+ {
+  "id": "N052",
+  "msisdn": "0563570226",
+  "cancel_day": -40,
+  "profile": "updating",
+  "tenure_years": 12.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-22"
+ },
+ {
+  "id": "N053",
+  "msisdn": "0508986138",
+  "cancel_day": -20,
+  "profile": "light",
+  "tenure_years": 13.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-11"
+ },
+ {
+  "id": "N054",
+  "msisdn": "0568486523",
+  "cancel_day": -32,
+  "profile": "updating",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-30"
+ },
+ {
+  "id": "N055",
+  "msisdn": "0501505008",
+  "cancel_day": -57,
+  "profile": "updating",
+  "tenure_years": 8.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-05"
+ },
+ {
+  "id": "N056",
+  "msisdn": "0505816192",
+  "cancel_day": -39,
+  "profile": "light",
+  "tenure_years": 15.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N057",
+  "msisdn": "0544774438",
+  "cancel_day": -32,
+  "profile": "light",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-30"
+ },
+ {
+  "id": "N058",
+  "msisdn": "0582479662",
+  "cancel_day": -20,
+  "profile": "light",
+  "tenure_years": 8.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-11"
+ },
+ {
+  "id": "N059",
+  "msisdn": "0540202703",
+  "cancel_day": -44,
+  "profile": "heavy",
+  "tenure_years": 7.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-18"
+ },
+ {
+  "id": "N060",
+  "msisdn": "0558291984",
+  "cancel_day": -53,
+  "profile": "clean",
+  "tenure_years": 9.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-09"
+ },
+ {
+  "id": "N061",
+  "msisdn": "0588403816",
+  "cancel_day": -22,
+  "profile": "updating",
+  "tenure_years": 8.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-09"
+ },
+ {
+  "id": "N062",
+  "msisdn": "0530149180",
+  "cancel_day": -8,
+  "profile": "updating",
+  "tenure_years": 2.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N063",
+  "msisdn": "0532564076",
+  "cancel_day": -12,
+  "profile": "light",
+  "tenure_years": 4.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-19"
+ },
+ {
+  "id": "N064",
+  "msisdn": "0557606340",
+  "cancel_day": -14,
+  "profile": "heavy",
+  "tenure_years": 16.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N065",
+  "msisdn": "0586716345",
+  "cancel_day": -63,
+  "profile": "updating",
+  "tenure_years": 3.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N066",
+  "msisdn": "0564729729",
+  "cancel_day": -71,
+  "profile": "updating",
+  "tenure_years": 3.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-21"
+ },
+ {
+  "id": "N067",
+  "msisdn": "0500004444",
+  "cancel_day": -57,
+  "profile": "light",
+  "tenure_years": 12.2,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-05"
+ },
+ {
+  "id": "N068",
+  "msisdn": "0547380700",
+  "cancel_day": -82,
+  "profile": "heavy",
+  "tenure_years": 4.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N069",
+  "msisdn": "0539566964",
+  "cancel_day": -86,
+  "profile": "light",
+  "tenure_years": 8.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-06"
+ },
+ {
+  "id": "N070",
+  "msisdn": "0593958853",
+  "cancel_day": -39,
+  "profile": "updating",
+  "tenure_years": 3.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N071",
+  "msisdn": "0580603535",
+  "cancel_day": -84,
+  "profile": "clean",
+  "tenure_years": 3.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-08"
+ },
+ {
+  "id": "N072",
+  "msisdn": "0501111111",
+  "cancel_day": -24,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-07"
+ },
+ {
+  "id": "N073",
+  "msisdn": "0557007109",
+  "cancel_day": -75,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N074",
+  "msisdn": "0580003333",
+  "cancel_day": -22,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-09"
+ },
+ {
+  "id": "N075",
+  "msisdn": "0587343243",
+  "cancel_day": -92,
+  "profile": "updating",
+  "tenure_years": 14.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-31"
+ },
+ {
+  "id": "N076",
+  "msisdn": "0584250501",
+  "cancel_day": -97,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-26"
+ },
+ {
+  "id": "N077",
+  "msisdn": "0537700940",
+  "cancel_day": -67,
+  "profile": "updating",
+  "tenure_years": 13.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-25"
+ },
+ {
+  "id": "N078",
+  "msisdn": "0553862766",
+  "cancel_day": -50,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-12"
+ },
+ {
+  "id": "N079",
+  "msisdn": "0533333333",
+  "cancel_day": -18,
+  "profile": "updating",
+  "tenure_years": 8.2,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N080",
+  "msisdn": "0539473385",
+  "cancel_day": -37,
+  "profile": "updating",
+  "tenure_years": 8.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N081",
+  "msisdn": "0581846336",
+  "cancel_day": -86,
+  "profile": "heavy",
+  "tenure_years": 2.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-06"
+ },
+ {
+  "id": "N082",
+  "msisdn": "0588370801",
+  "cancel_day": -86,
+  "profile": "updating",
+  "tenure_years": 10.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-06"
+ },
+ {
+  "id": "N083",
+  "msisdn": "0535834969",
+  "cancel_day": -86,
+  "profile": "light",
+  "tenure_years": 8.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-06"
+ },
+ {
+  "id": "N084",
+  "msisdn": "0592476448",
+  "cancel_day": -70,
+  "profile": "clean",
+  "tenure_years": 7.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-22"
+ },
+ {
+  "id": "N085",
+  "msisdn": "0589529049",
+  "cancel_day": -26,
+  "profile": "debt",
+  "tenure_years": 5.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-05"
+ },
+ {
+  "id": "N086",
+  "msisdn": "0598453518",
+  "cancel_day": -74,
+  "profile": "clean",
+  "tenure_years": 5.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-18"
+ },
+ {
+  "id": "N087",
+  "msisdn": "0549996705",
+  "cancel_day": -99,
+  "profile": "clean",
+  "tenure_years": 7.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N088",
+  "msisdn": "0537523539",
+  "cancel_day": -67,
+  "profile": "debt",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-25"
+ },
+ {
+  "id": "N089",
+  "msisdn": "0558744844",
+  "cancel_day": -51,
+  "profile": "debt",
+  "tenure_years": 3.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-11"
+ },
+ {
+  "id": "N090",
+  "msisdn": "0540315875",
+  "cancel_day": -71,
+  "profile": "updating",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-21"
+ },
+ {
+  "id": "N091",
+  "msisdn": "0509423433",
+  "cancel_day": -27,
+  "profile": "light",
+  "tenure_years": 11.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-04"
+ },
+ {
+  "id": "N092",
+  "msisdn": "0532712261",
+  "cancel_day": -75,
+  "profile": "heavy",
+  "tenure_years": 3.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N093",
+  "msisdn": "0591365686",
+  "cancel_day": -42,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-20"
+ },
+ {
+  "id": "N094",
+  "msisdn": "0585854556",
+  "cancel_day": -41,
+  "profile": "heavy",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-21"
+ },
+ {
+  "id": "N095",
+  "msisdn": "0547137526",
+  "cancel_day": -85,
+  "profile": "light",
+  "tenure_years": 14.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-07"
+ },
+ {
+  "id": "N096",
+  "msisdn": "0503998396",
+  "cancel_day": -70,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-22"
+ },
+ {
+  "id": "N097",
+  "msisdn": "0586600143",
+  "cancel_day": -62,
+  "profile": "updating",
+  "tenure_years": 5.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-30"
+ },
+ {
+  "id": "N098",
+  "msisdn": "0504154416",
+  "cancel_day": -30,
+  "profile": "updating",
+  "tenure_years": 4.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N099",
+  "msisdn": "0550002222",
+  "cancel_day": -72,
+  "profile": "updating",
+  "tenure_years": 12.2,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-20"
+ },
+ {
+  "id": "N100",
+  "msisdn": "0567110700",
+  "cancel_day": -94,
+  "profile": "heavy",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-29"
+ },
+ {
+  "id": "N101",
+  "msisdn": "0546152034",
+  "cancel_day": -30,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N102",
+  "msisdn": "0587848853",
+  "cancel_day": -72,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-20"
+ },
+ {
+  "id": "N103",
+  "msisdn": "0581311644",
+  "cancel_day": -58,
+  "profile": "clean",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-04"
+ },
+ {
+  "id": "N104",
+  "msisdn": "0503141473",
+  "cancel_day": -56,
+  "profile": "updating",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-06"
+ },
+ {
+  "id": "N105",
+  "msisdn": "0597172859",
+  "cancel_day": -99,
+  "profile": "updating",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N106",
+  "msisdn": "0559930864",
+  "cancel_day": -69,
+  "profile": "debt",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-23"
+ },
+ {
+  "id": "N107",
+  "msisdn": "0538523508",
+  "cancel_day": -82,
+  "profile": "updating",
+  "tenure_years": 12.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N108",
+  "msisdn": "0543131518",
+  "cancel_day": -69,
+  "profile": "debt",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-23"
+ },
+ {
+  "id": "N109",
+  "msisdn": "0508204663",
+  "cancel_day": -16,
+  "profile": "heavy",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N110",
+  "msisdn": "0557770000",
+  "cancel_day": -69,
+  "profile": "light",
+  "tenure_years": 2.0,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-23"
+ },
+ {
+  "id": "N111",
+  "msisdn": "0582559553",
+  "cancel_day": -93,
+  "profile": "updating",
+  "tenure_years": 4.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-30"
+ },
+ {
+  "id": "N112",
+  "msisdn": "0595944609",
+  "cancel_day": -78,
+  "profile": "light",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-14"
+ },
+ {
+  "id": "N113",
+  "msisdn": "0585467738",
+  "cancel_day": -18,
+  "profile": "updating",
+  "tenure_years": 2.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N114",
+  "msisdn": "0586378132",
+  "cancel_day": -66,
+  "profile": "heavy",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-26"
+ },
+ {
+  "id": "N115",
+  "msisdn": "0544285830",
+  "cancel_day": -32,
+  "profile": "updating",
+  "tenure_years": 3.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-30"
+ },
+ {
+  "id": "N116",
+  "msisdn": "0596488389",
+  "cancel_day": -98,
+  "profile": "clean",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-25"
+ },
+ {
+  "id": "N117",
+  "msisdn": "0590160662",
+  "cancel_day": -14,
+  "profile": "heavy",
+  "tenure_years": 8.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N118",
+  "msisdn": "0508691770",
+  "cancel_day": -24,
+  "profile": "light",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-07"
+ },
+ {
+  "id": "N119",
+  "msisdn": "0501613111",
+  "cancel_day": -32,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-30"
+ },
+ {
+  "id": "N120",
+  "msisdn": "0566660000",
+  "cancel_day": -69,
+  "profile": "updating",
+  "tenure_years": 0.3,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-23"
+ },
+ {
+  "id": "N121",
+  "msisdn": "0591983646",
+  "cancel_day": -47,
+  "profile": "heavy",
+  "tenure_years": 13.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N122",
+  "msisdn": "0541895674",
+  "cancel_day": -10,
+  "profile": "light",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N123",
+  "msisdn": "0500092757",
+  "cancel_day": -28,
+  "profile": "heavy",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-03"
+ },
+ {
+  "id": "N124",
+  "msisdn": "0551805565",
+  "cancel_day": -5,
+  "profile": "light",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-26"
+ },
+ {
+  "id": "N125",
+  "msisdn": "0555012409",
+  "cancel_day": -14,
+  "profile": "debt",
+  "tenure_years": 5.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N126",
+  "msisdn": "0562460098",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 4.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N127",
+  "msisdn": "0584444444",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 9.6,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N128",
+  "msisdn": "0564594640",
+  "cancel_day": -9,
+  "profile": "updating",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-22"
+ },
+ {
+  "id": "N129",
+  "msisdn": "0501018116",
+  "cancel_day": -81,
+  "profile": "light",
+  "tenure_years": 12.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N130",
+  "msisdn": "0546040827",
+  "cancel_day": -35,
+  "profile": "updating",
+  "tenure_years": 4.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-27"
+ },
+ {
+  "id": "N131",
+  "msisdn": "0584321322",
+  "cancel_day": -86,
+  "profile": "heavy",
+  "tenure_years": 8.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-06"
+ },
+ {
+  "id": "N132",
+  "msisdn": "0585706537",
+  "cancel_day": -16,
+  "profile": "updating",
+  "tenure_years": 7.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N133",
+  "msisdn": "0541099821",
+  "cancel_day": -98,
+  "profile": "updating",
+  "tenure_years": 15.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-25"
+ },
+ {
+  "id": "N134",
+  "msisdn": "0592222222",
+  "cancel_day": -59,
+  "profile": "clean",
+  "tenure_years": 4.3,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-03"
+ },
+ {
+  "id": "N135",
+  "msisdn": "0565956578",
+  "cancel_day": -88,
+  "profile": "light",
+  "tenure_years": 16.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N136",
+  "msisdn": "0535128257",
+  "cancel_day": -10,
+  "profile": "updating",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N137",
+  "msisdn": "0580008888",
+  "cancel_day": -58,
+  "profile": "heavy",
+  "tenure_years": 8.1,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-04"
+ },
+ {
+  "id": "N138",
+  "msisdn": "0554693320",
+  "cancel_day": -51,
+  "profile": "heavy",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-11"
+ },
+ {
+  "id": "N139",
+  "msisdn": "0547662977",
+  "cancel_day": -21,
+  "profile": "updating",
+  "tenure_years": 14.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N140",
+  "msisdn": "0582553094",
+  "cancel_day": -94,
+  "profile": "heavy",
+  "tenure_years": 7.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-29"
+ },
+ {
+  "id": "N141",
+  "msisdn": "0548193745",
+  "cancel_day": -7,
+  "profile": "light",
+  "tenure_years": 3.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-24"
+ },
+ {
+  "id": "N142",
+  "msisdn": "0566464733",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 14.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N143",
+  "msisdn": "0532540753",
+  "cancel_day": -37,
+  "profile": "updating",
+  "tenure_years": 13.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N144",
+  "msisdn": "0598060280",
+  "cancel_day": -37,
+  "profile": "light",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N145",
+  "msisdn": "0584988553",
+  "cancel_day": -25,
+  "profile": "heavy",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-06"
+ },
+ {
+  "id": "N146",
+  "msisdn": "0560001111",
+  "cancel_day": -10,
+  "profile": "light",
+  "tenure_years": 3.1,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N147",
+  "msisdn": "0588446913",
+  "cancel_day": -39,
+  "profile": "heavy",
+  "tenure_years": 1.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N148",
+  "msisdn": "0504186762",
+  "cancel_day": -65,
+  "profile": "clean",
+  "tenure_years": 2.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-27"
+ },
+ {
+  "id": "N149",
+  "msisdn": "0563038748",
+  "cancel_day": -84,
+  "profile": "light",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-08"
+ },
+ {
+  "id": "N150",
+  "msisdn": "0591200854",
+  "cancel_day": -77,
+  "profile": "heavy",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-15"
+ },
+ {
+  "id": "N151",
+  "msisdn": "0553716271",
+  "cancel_day": -47,
+  "profile": "clean",
+  "tenure_years": 2.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N152",
+  "msisdn": "0546660000",
+  "cancel_day": -7,
+  "profile": "heavy",
+  "tenure_years": 0.9,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-24"
+ },
+ {
+  "id": "N153",
+  "msisdn": "0530867026",
+  "cancel_day": -76,
+  "profile": "light",
+  "tenure_years": 2.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N154",
+  "msisdn": "0500254526",
+  "cancel_day": -88,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N155",
+  "msisdn": "0553330000",
+  "cancel_day": -39,
+  "profile": "updating",
+  "tenure_years": 5.6,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N156",
+  "msisdn": "0569964676",
+  "cancel_day": -68,
+  "profile": "heavy",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-24"
+ },
+ {
+  "id": "N157",
+  "msisdn": "0530327363",
+  "cancel_day": -28,
+  "profile": "updating",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-03"
+ },
+ {
+  "id": "N158",
+  "msisdn": "0542655419",
+  "cancel_day": -40,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-22"
+ },
+ {
+  "id": "N159",
+  "msisdn": "0531071481",
+  "cancel_day": -35,
+  "profile": "heavy",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-27"
+ },
+ {
+  "id": "N160",
+  "msisdn": "0551295852",
+  "cancel_day": -68,
+  "profile": "updating",
+  "tenure_years": 10.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-24"
+ },
+ {
+  "id": "N161",
+  "msisdn": "0507346987",
+  "cancel_day": -30,
+  "profile": "heavy",
+  "tenure_years": 4.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N162",
+  "msisdn": "0501881240",
+  "cancel_day": -45,
+  "profile": "updating",
+  "tenure_years": 18.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-17"
+ },
+ {
+  "id": "N163",
+  "msisdn": "0582866938",
+  "cancel_day": -43,
+  "profile": "updating",
+  "tenure_years": 8.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N164",
+  "msisdn": "0504313228",
+  "cancel_day": -36,
+  "profile": "light",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-26"
+ },
+ {
+  "id": "N165",
+  "msisdn": "0501951513",
+  "cancel_day": -49,
+  "profile": "clean",
+  "tenure_years": 3.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-13"
+ },
+ {
+  "id": "N166",
+  "msisdn": "0568357953",
+  "cancel_day": -99,
+  "profile": "clean",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N167",
+  "msisdn": "0595555555",
+  "cancel_day": -25,
+  "profile": "heavy",
+  "tenure_years": 14.3,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-06"
+ },
+ {
+  "id": "N168",
+  "msisdn": "0597000426",
+  "cancel_day": -20,
+  "profile": "updating",
+  "tenure_years": 7.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-11"
+ },
+ {
+  "id": "N169",
+  "msisdn": "0507777777",
+  "cancel_day": -29,
+  "profile": "heavy",
+  "tenure_years": 17.8,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-02"
+ },
+ {
+  "id": "N170",
+  "msisdn": "0543868972",
+  "cancel_day": -5,
+  "profile": "heavy",
+  "tenure_years": 4.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-26"
+ },
+ {
+  "id": "N171",
+  "msisdn": "0561638529",
+  "cancel_day": -50,
+  "profile": "updating",
+  "tenure_years": 12.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-12"
+ },
+ {
+  "id": "N172",
+  "msisdn": "0506998155",
+  "cancel_day": -95,
+  "profile": "heavy",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N173",
+  "msisdn": "0585177782",
+  "cancel_day": -11,
+  "profile": "debt",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-20"
+ },
+ {
+  "id": "N174",
+  "msisdn": "0593207700",
+  "cancel_day": -26,
+  "profile": "light",
+  "tenure_years": 13.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-05"
+ },
+ {
+  "id": "N175",
+  "msisdn": "0597770000",
+  "cancel_day": -27,
+  "profile": "updating",
+  "tenure_years": 2.9,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-04"
+ },
+ {
+  "id": "N176",
+  "msisdn": "0599206557",
+  "cancel_day": -88,
+  "profile": "light",
+  "tenure_years": 17.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N177",
+  "msisdn": "0530008888",
+  "cancel_day": -73,
+  "profile": "updating",
+  "tenure_years": 5.9,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N178",
+  "msisdn": "0563825679",
+  "cancel_day": -34,
+  "profile": "light",
+  "tenure_years": 3.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-28"
+ },
+ {
+  "id": "N179",
+  "msisdn": "0504099431",
+  "cancel_day": -35,
+  "profile": "light",
+  "tenure_years": 5.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-27"
+ },
+ {
+  "id": "N180",
+  "msisdn": "0539835463",
+  "cancel_day": -48,
+  "profile": "light",
+  "tenure_years": 5.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-14"
+ },
+ {
+  "id": "N181",
+  "msisdn": "0580001111",
+  "cancel_day": -43,
+  "profile": "updating",
+  "tenure_years": 12.7,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N182",
+  "msisdn": "0559896634",
+  "cancel_day": -45,
+  "profile": "updating",
+  "tenure_years": 17.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-17"
+ },
+ {
+  "id": "N183",
+  "msisdn": "0599033758",
+  "cancel_day": -74,
+  "profile": "light",
+  "tenure_years": 4.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-18"
+ },
+ {
+  "id": "N184",
+  "msisdn": "0590218503",
+  "cancel_day": -97,
+  "profile": "light",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-26"
+ },
+ {
+  "id": "N185",
+  "msisdn": "0558651698",
+  "cancel_day": -93,
+  "profile": "debt",
+  "tenure_years": 12.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-30"
+ },
+ {
+  "id": "N186",
+  "msisdn": "0541615339",
+  "cancel_day": -38,
+  "profile": "light",
+  "tenure_years": 5.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-24"
+ },
+ {
+  "id": "N187",
+  "msisdn": "0535453723",
+  "cancel_day": -24,
+  "profile": "heavy",
+  "tenure_years": 14.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-07"
+ },
+ {
+  "id": "N188",
+  "msisdn": "0582679883",
+  "cancel_day": -22,
+  "profile": "light",
+  "tenure_years": 13.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-09"
+ },
+ {
+  "id": "N189",
+  "msisdn": "0594525437",
+  "cancel_day": -79,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-13"
+ },
+ {
+  "id": "N190",
+  "msisdn": "0549999999",
+  "cancel_day": -89,
+  "profile": "light",
+  "tenure_years": 1.9,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-03"
+ },
+ {
+  "id": "N191",
+  "msisdn": "0552220000",
+  "cancel_day": -46,
+  "profile": "debt",
+  "tenure_years": 0.3,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N192",
+  "msisdn": "0509379871",
+  "cancel_day": -43,
+  "profile": "debt",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N193",
+  "msisdn": "0558236050",
+  "cancel_day": -88,
+  "profile": "heavy",
+  "tenure_years": 9.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N194",
+  "msisdn": "0596888645",
+  "cancel_day": -46,
+  "profile": "clean",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N195",
+  "msisdn": "0532549052",
+  "cancel_day": -27,
+  "profile": "heavy",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-04"
+ },
+ {
+  "id": "N196",
+  "msisdn": "0500384999",
+  "cancel_day": -75,
+  "profile": "clean",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N197",
+  "msisdn": "0593940868",
+  "cancel_day": -36,
+  "profile": "light",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-26"
+ },
+ {
+  "id": "N198",
+  "msisdn": "0538500043",
+  "cancel_day": -67,
+  "profile": "clean",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-25"
+ },
+ {
+  "id": "N199",
+  "msisdn": "0581582616",
+  "cancel_day": -81,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N200",
+  "msisdn": "0555349961",
+  "cancel_day": -59,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-03"
+ },
+ {
+  "id": "N201",
+  "msisdn": "0532689572",
+  "cancel_day": -73,
+  "profile": "heavy",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N202",
+  "msisdn": "0504166940",
+  "cancel_day": -81,
+  "profile": "heavy",
+  "tenure_years": 15.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N203",
+  "msisdn": "0598904346",
+  "cancel_day": -16,
+  "profile": "light",
+  "tenure_years": 4.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N204",
+  "msisdn": "0566142030",
+  "cancel_day": -97,
+  "profile": "debt",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-26"
+ },
+ {
+  "id": "N205",
+  "msisdn": "0587276129",
+  "cancel_day": -95,
+  "profile": "updating",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N206",
+  "msisdn": "0552276669",
+  "cancel_day": -97,
+  "profile": "updating",
+  "tenure_years": 2.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-26"
+ },
+ {
+  "id": "N207",
+  "msisdn": "0555986198",
+  "cancel_day": -15,
+  "profile": "heavy",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-16"
+ },
+ {
+  "id": "N208",
+  "msisdn": "0565163245",
+  "cancel_day": -45,
+  "profile": "updating",
+  "tenure_years": 3.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-17"
+ },
+ {
+  "id": "N209",
+  "msisdn": "0547788323",
+  "cancel_day": -28,
+  "profile": "heavy",
+  "tenure_years": 12.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-03"
+ },
+ {
+  "id": "N210",
+  "msisdn": "0562071689",
+  "cancel_day": -50,
+  "profile": "updating",
+  "tenure_years": 2.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-12"
+ },
+ {
+  "id": "N211",
+  "msisdn": "0559513007",
+  "cancel_day": -41,
+  "profile": "heavy",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-21"
+ },
+ {
+  "id": "N212",
+  "msisdn": "0548532408",
+  "cancel_day": -16,
+  "profile": "debt",
+  "tenure_years": 6.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N213",
+  "msisdn": "0583604273",
+  "cancel_day": -19,
+  "profile": "heavy",
+  "tenure_years": 9.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-12"
+ },
+ {
+  "id": "N214",
+  "msisdn": "0558192837",
+  "cancel_day": -13,
+  "profile": "updating",
+  "tenure_years": 14.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N215",
+  "msisdn": "0588150426",
+  "cancel_day": -76,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N216",
+  "msisdn": "0500327945",
+  "cancel_day": -71,
+  "profile": "heavy",
+  "tenure_years": 7.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-21"
+ },
+ {
+  "id": "N217",
+  "msisdn": "0593686641",
+  "cancel_day": -16,
+  "profile": "updating",
+  "tenure_years": 6.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N218",
+  "msisdn": "0557955801",
+  "cancel_day": -7,
+  "profile": "clean",
+  "tenure_years": 8.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-24"
+ },
+ {
+  "id": "N219",
+  "msisdn": "0552811924",
+  "cancel_day": -47,
+  "profile": "heavy",
+  "tenure_years": 1.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N220",
+  "msisdn": "0559429846",
+  "cancel_day": -65,
+  "profile": "heavy",
+  "tenure_years": 3.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-27"
+ },
+ {
+  "id": "N221",
+  "msisdn": "0598655052",
+  "cancel_day": -92,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-31"
+ },
+ {
+  "id": "N222",
+  "msisdn": "0547150409",
+  "cancel_day": -46,
+  "profile": "heavy",
+  "tenure_years": 17.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N223",
+  "msisdn": "0549687976",
+  "cancel_day": -13,
+  "profile": "debt",
+  "tenure_years": 9.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N224",
+  "msisdn": "0559146053",
+  "cancel_day": -16,
+  "profile": "heavy",
+  "tenure_years": 17.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N225",
+  "msisdn": "0533161117",
+  "cancel_day": -16,
+  "profile": "heavy",
+  "tenure_years": 13.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N226",
+  "msisdn": "0561130835",
+  "cancel_day": -23,
+  "profile": "debt",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-08"
+ },
+ {
+  "id": "N227",
+  "msisdn": "0557703979",
+  "cancel_day": -60,
+  "profile": "updating",
+  "tenure_years": 14.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-02"
+ },
+ {
+  "id": "N228",
+  "msisdn": "0500006666",
+  "cancel_day": -87,
+  "profile": "light",
+  "tenure_years": 13.3,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N229",
+  "msisdn": "0585244121",
+  "cancel_day": -66,
+  "profile": "updating",
+  "tenure_years": 5.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-26"
+ },
+ {
+  "id": "N230",
+  "msisdn": "0531793985",
+  "cancel_day": -47,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N231",
+  "msisdn": "0582612392",
+  "cancel_day": -64,
+  "profile": "debt",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N232",
+  "msisdn": "0541157839",
+  "cancel_day": -6,
+  "profile": "light",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-25"
+ },
+ {
+  "id": "N233",
+  "msisdn": "0587327029",
+  "cancel_day": -59,
+  "profile": "heavy",
+  "tenure_years": 3.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-03"
+ },
+ {
+  "id": "N234",
+  "msisdn": "0548122646",
+  "cancel_day": -73,
+  "profile": "light",
+  "tenure_years": 11.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N235",
+  "msisdn": "0585781977",
+  "cancel_day": -63,
+  "profile": "clean",
+  "tenure_years": 1.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N236",
+  "msisdn": "0568387320",
+  "cancel_day": -44,
+  "profile": "clean",
+  "tenure_years": 16.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-18"
+ },
+ {
+  "id": "N237",
+  "msisdn": "0549264744",
+  "cancel_day": -10,
+  "profile": "heavy",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N238",
+  "msisdn": "0591211620",
+  "cancel_day": -19,
+  "profile": "updating",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-12"
+ },
+ {
+  "id": "N239",
+  "msisdn": "0550147408",
+  "cancel_day": -23,
+  "profile": "heavy",
+  "tenure_years": 4.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-08"
+ },
+ {
+  "id": "N240",
+  "msisdn": "0534808011",
+  "cancel_day": -29,
+  "profile": "heavy",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-02"
+ },
+ {
+  "id": "N241",
+  "msisdn": "0504057603",
+  "cancel_day": -82,
+  "profile": "clean",
+  "tenure_years": 2.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N242",
+  "msisdn": "0588631204",
+  "cancel_day": -7,
+  "profile": "light",
+  "tenure_years": 3.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-24"
+ },
+ {
+  "id": "N243",
+  "msisdn": "0590197149",
+  "cancel_day": -70,
+  "profile": "updating",
+  "tenure_years": 7.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-22"
+ },
+ {
+  "id": "N244",
+  "msisdn": "0588293308",
+  "cancel_day": -15,
+  "profile": "clean",
+  "tenure_years": 15.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-16"
+ },
+ {
+  "id": "N245",
+  "msisdn": "0549961072",
+  "cancel_day": -27,
+  "profile": "updating",
+  "tenure_years": 7.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-04"
+ },
+ {
+  "id": "N246",
+  "msisdn": "0543323375",
+  "cancel_day": -65,
+  "profile": "updating",
+  "tenure_years": 3.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-27"
+ },
+ {
+  "id": "N247",
+  "msisdn": "0586480127",
+  "cancel_day": -99,
+  "profile": "updating",
+  "tenure_years": 14.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N248",
+  "msisdn": "0539500207",
+  "cancel_day": -46,
+  "profile": "debt",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N249",
+  "msisdn": "0591937975",
+  "cancel_day": -87,
+  "profile": "updating",
+  "tenure_years": 15.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N250",
+  "msisdn": "0566893943",
+  "cancel_day": -59,
+  "profile": "debt",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-03"
+ },
+ {
+  "id": "N251",
+  "msisdn": "0554046861",
+  "cancel_day": -48,
+  "profile": "updating",
+  "tenure_years": 5.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-14"
+ },
+ {
+  "id": "N252",
+  "msisdn": "0550547065",
+  "cancel_day": -7,
+  "profile": "updating",
+  "tenure_years": 10.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-24"
+ },
+ {
+  "id": "N253",
+  "msisdn": "0502514817",
+  "cancel_day": -18,
+  "profile": "heavy",
+  "tenure_years": 5.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N254",
+  "msisdn": "0536201928",
+  "cancel_day": -82,
+  "profile": "light",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N255",
+  "msisdn": "0500058909",
+  "cancel_day": -52,
+  "profile": "updating",
+  "tenure_years": 7.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-10"
+ },
+ {
+  "id": "N256",
+  "msisdn": "0587326336",
+  "cancel_day": -13,
+  "profile": "light",
+  "tenure_years": 10.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N257",
+  "msisdn": "0596347606",
+  "cancel_day": -29,
+  "profile": "updating",
+  "tenure_years": 11.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-02"
+ },
+ {
+  "id": "N258",
+  "msisdn": "0508469167",
+  "cancel_day": -46,
+  "profile": "heavy",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N259",
+  "msisdn": "0542331594",
+  "cancel_day": -12,
+  "profile": "light",
+  "tenure_years": 12.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-19"
+ },
+ {
+  "id": "N260",
+  "msisdn": "0508796536",
+  "cancel_day": -20,
+  "profile": "light",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-11"
+ },
+ {
+  "id": "N261",
+  "msisdn": "0531130809",
+  "cancel_day": -36,
+  "profile": "light",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-26"
+ },
+ {
+  "id": "N262",
+  "msisdn": "0547627466",
+  "cancel_day": -56,
+  "profile": "heavy",
+  "tenure_years": 2.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-06"
+ },
+ {
+  "id": "N263",
+  "msisdn": "0538970636",
+  "cancel_day": -44,
+  "profile": "heavy",
+  "tenure_years": 7.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-18"
+ },
+ {
+  "id": "N264",
+  "msisdn": "0598285604",
+  "cancel_day": -84,
+  "profile": "debt",
+  "tenure_years": 10.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-08"
+ },
+ {
+  "id": "N265",
+  "msisdn": "0544386456",
+  "cancel_day": -37,
+  "profile": "updating",
+  "tenure_years": 4.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N266",
+  "msisdn": "0582698351",
+  "cancel_day": -49,
+  "profile": "updating",
+  "tenure_years": 15.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-13"
+ },
+ {
+  "id": "N267",
+  "msisdn": "0595948525",
+  "cancel_day": -78,
+  "profile": "light",
+  "tenure_years": 11.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-14"
+ },
+ {
+  "id": "N268",
+  "msisdn": "0534608161",
+  "cancel_day": -55,
+  "profile": "updating",
+  "tenure_years": 2.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-07"
+ },
+ {
+  "id": "N269",
+  "msisdn": "0531519597",
+  "cancel_day": -66,
+  "profile": "updating",
+  "tenure_years": 10.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-26"
+ },
+ {
+  "id": "N270",
+  "msisdn": "0538358989",
+  "cancel_day": -70,
+  "profile": "heavy",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-22"
+ },
+ {
+  "id": "N271",
+  "msisdn": "0546861425",
+  "cancel_day": -13,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N272",
+  "msisdn": "0567816251",
+  "cancel_day": -38,
+  "profile": "heavy",
+  "tenure_years": 17.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-24"
+ },
+ {
+  "id": "N273",
+  "msisdn": "0553983744",
+  "cancel_day": -32,
+  "profile": "light",
+  "tenure_years": 9.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-30"
+ },
+ {
+  "id": "N274",
+  "msisdn": "0567365902",
+  "cancel_day": -39,
+  "profile": "light",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N275",
+  "msisdn": "0587573893",
+  "cancel_day": -62,
+  "profile": "heavy",
+  "tenure_years": 1.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-30"
+ },
+ {
+  "id": "N276",
+  "msisdn": "0560220718",
+  "cancel_day": -87,
+  "profile": "light",
+  "tenure_years": 10.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N277",
+  "msisdn": "0569890267",
+  "cancel_day": -100,
+  "profile": "updating",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-23"
+ },
+ {
+  "id": "N278",
+  "msisdn": "0507462965",
+  "cancel_day": -64,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N279",
+  "msisdn": "0542612414",
+  "cancel_day": -10,
+  "profile": "clean",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-21"
+ },
+ {
+  "id": "N280",
+  "msisdn": "0555495302",
+  "cancel_day": -52,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-10"
+ },
+ {
+  "id": "N281",
+  "msisdn": "0563291005",
+  "cancel_day": -74,
+  "profile": "clean",
+  "tenure_years": 9.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-18"
+ },
+ {
+  "id": "N282",
+  "msisdn": "0538913777",
+  "cancel_day": -96,
+  "profile": "updating",
+  "tenure_years": 12.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-27"
+ },
+ {
+  "id": "N283",
+  "msisdn": "0508595347",
+  "cancel_day": -82,
+  "profile": "updating",
+  "tenure_years": 13.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N284",
+  "msisdn": "0531157816",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N285",
+  "msisdn": "0560140532",
+  "cancel_day": -82,
+  "profile": "updating",
+  "tenure_years": 14.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N286",
+  "msisdn": "0543090609",
+  "cancel_day": -29,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-02"
+ },
+ {
+  "id": "N287",
+  "msisdn": "0564265650",
+  "cancel_day": -13,
+  "profile": "updating",
+  "tenure_years": 7.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N288",
+  "msisdn": "0551139540",
+  "cancel_day": -46,
+  "profile": "updating",
+  "tenure_years": 1.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N289",
+  "msisdn": "0533233489",
+  "cancel_day": -83,
+  "profile": "updating",
+  "tenure_years": 15.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-09"
+ },
+ {
+  "id": "N290",
+  "msisdn": "0539822799",
+  "cancel_day": -67,
+  "profile": "updating",
+  "tenure_years": 14.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-25"
+ },
+ {
+  "id": "N291",
+  "msisdn": "0598597594",
+  "cancel_day": -53,
+  "profile": "updating",
+  "tenure_years": 4.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-09"
+ },
+ {
+  "id": "N292",
+  "msisdn": "0506701574",
+  "cancel_day": -16,
+  "profile": "debt",
+  "tenure_years": 12.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N293",
+  "msisdn": "0541286666",
+  "cancel_day": -87,
+  "profile": "light",
+  "tenure_years": 1.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N294",
+  "msisdn": "0536910722",
+  "cancel_day": -75,
+  "profile": "heavy",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N295",
+  "msisdn": "0509999999",
+  "cancel_day": -43,
+  "profile": "clean",
+  "tenure_years": 4.1,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N296",
+  "msisdn": "0503415384",
+  "cancel_day": -43,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N297",
+  "msisdn": "0532368466",
+  "cancel_day": -51,
+  "profile": "heavy",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-11"
+ },
+ {
+  "id": "N298",
+  "msisdn": "0547360227",
+  "cancel_day": -46,
+  "profile": "heavy",
+  "tenure_years": 13.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N299",
+  "msisdn": "0549108140",
+  "cancel_day": -28,
+  "profile": "light",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-03"
+ },
+ {
+  "id": "N300",
+  "msisdn": "0592834174",
+  "cancel_day": -20,
+  "profile": "updating",
+  "tenure_years": 2.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-11"
+ },
+ {
+  "id": "N301",
+  "msisdn": "0596979811",
+  "cancel_day": -89,
+  "profile": "debt",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-03"
+ },
+ {
+  "id": "N302",
+  "msisdn": "0504218611",
+  "cancel_day": -77,
+  "profile": "clean",
+  "tenure_years": 2.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-15"
+ },
+ {
+  "id": "N303",
+  "msisdn": "0548278710",
+  "cancel_day": -39,
+  "profile": "updating",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N304",
+  "msisdn": "0550071532",
+  "cancel_day": -18,
+  "profile": "updating",
+  "tenure_years": 3.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N305",
+  "msisdn": "0558528001",
+  "cancel_day": -33,
+  "profile": "updating",
+  "tenure_years": 13.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-29"
+ },
+ {
+  "id": "N306",
+  "msisdn": "0533314640",
+  "cancel_day": -73,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N307",
+  "msisdn": "0596962366",
+  "cancel_day": -58,
+  "profile": "light",
+  "tenure_years": 4.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-04"
+ },
+ {
+  "id": "N308",
+  "msisdn": "0593681917",
+  "cancel_day": -43,
+  "profile": "updating",
+  "tenure_years": 5.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N309",
+  "msisdn": "0599990000",
+  "cancel_day": -43,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N310",
+  "msisdn": "0506923014",
+  "cancel_day": -51,
+  "profile": "light",
+  "tenure_years": 16.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-11"
+ },
+ {
+  "id": "N311",
+  "msisdn": "0532891581",
+  "cancel_day": -8,
+  "profile": "updating",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N312",
+  "msisdn": "0538537272",
+  "cancel_day": -54,
+  "profile": "updating",
+  "tenure_years": 6.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-08"
+ },
+ {
+  "id": "N313",
+  "msisdn": "0540517264",
+  "cancel_day": -68,
+  "profile": "heavy",
+  "tenure_years": 7.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-24"
+ },
+ {
+  "id": "N314",
+  "msisdn": "0544440000",
+  "cancel_day": -9,
+  "profile": "updating",
+  "tenure_years": 1.1,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-22"
+ },
+ {
+  "id": "N315",
+  "msisdn": "0590808470",
+  "cancel_day": -94,
+  "profile": "heavy",
+  "tenure_years": 16.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-29"
+ },
+ {
+  "id": "N316",
+  "msisdn": "0587212531",
+  "cancel_day": -81,
+  "profile": "updating",
+  "tenure_years": 4.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N317",
+  "msisdn": "0583390785",
+  "cancel_day": -82,
+  "profile": "updating",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N318",
+  "msisdn": "0553685307",
+  "cancel_day": -21,
+  "profile": "updating",
+  "tenure_years": 3.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N319",
+  "msisdn": "0534413807",
+  "cancel_day": -40,
+  "profile": "updating",
+  "tenure_years": 15.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-22"
+ },
+ {
+  "id": "N320",
+  "msisdn": "0596897925",
+  "cancel_day": -14,
+  "profile": "light",
+  "tenure_years": 3.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N321",
+  "msisdn": "0569571500",
+  "cancel_day": -57,
+  "profile": "heavy",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-05"
+ },
+ {
+  "id": "N322",
+  "msisdn": "0545301561",
+  "cancel_day": -69,
+  "profile": "updating",
+  "tenure_years": 14.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-23"
+ },
+ {
+  "id": "N323",
+  "msisdn": "0595935704",
+  "cancel_day": -71,
+  "profile": "clean",
+  "tenure_years": 11.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-21"
+ },
+ {
+  "id": "N324",
+  "msisdn": "0554474444",
+  "cancel_day": -95,
+  "profile": "updating",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N325",
+  "msisdn": "0501426620",
+  "cancel_day": -92,
+  "profile": "light",
+  "tenure_years": 8.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-31"
+ },
+ {
+  "id": "N326",
+  "msisdn": "0509470385",
+  "cancel_day": -6,
+  "profile": "light",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-25"
+ },
+ {
+  "id": "N327",
+  "msisdn": "0562222222",
+  "cancel_day": -23,
+  "profile": "updating",
+  "tenure_years": 10.3,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-08"
+ },
+ {
+  "id": "N328",
+  "msisdn": "0585163606",
+  "cancel_day": -80,
+  "profile": "clean",
+  "tenure_years": 10.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-12"
+ },
+ {
+  "id": "N329",
+  "msisdn": "0566948369",
+  "cancel_day": -37,
+  "profile": "clean",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N330",
+  "msisdn": "0565029161",
+  "cancel_day": -31,
+  "profile": "heavy",
+  "tenure_years": 12.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-31"
+ },
+ {
+  "id": "N331",
+  "msisdn": "0506780107",
+  "cancel_day": -99,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N332",
+  "msisdn": "0508363740",
+  "cancel_day": -32,
+  "profile": "heavy",
+  "tenure_years": 6.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-30"
+ },
+ {
+  "id": "N333",
+  "msisdn": "0567760819",
+  "cancel_day": -18,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N334",
+  "msisdn": "0598009060",
+  "cancel_day": -84,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-08"
+ },
+ {
+  "id": "N335",
+  "msisdn": "0587317116",
+  "cancel_day": -8,
+  "profile": "light",
+  "tenure_years": 8.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N336",
+  "msisdn": "0596709563",
+  "cancel_day": -27,
+  "profile": "updating",
+  "tenure_years": 13.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-04"
+ },
+ {
+  "id": "N337",
+  "msisdn": "0583343866",
+  "cancel_day": -79,
+  "profile": "updating",
+  "tenure_years": 4.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-13"
+ },
+ {
+  "id": "N338",
+  "msisdn": "0502827603",
+  "cancel_day": -37,
+  "profile": "updating",
+  "tenure_years": 3.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-25"
+ },
+ {
+  "id": "N339",
+  "msisdn": "0587573965",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N340",
+  "msisdn": "0508162830",
+  "cancel_day": -99,
+  "profile": "updating",
+  "tenure_years": 3.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N341",
+  "msisdn": "0589757795",
+  "cancel_day": -81,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N342",
+  "msisdn": "0540923505",
+  "cancel_day": -39,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N343",
+  "msisdn": "0531255865",
+  "cancel_day": -13,
+  "profile": "updating",
+  "tenure_years": 6.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N344",
+  "msisdn": "0594746760",
+  "cancel_day": -63,
+  "profile": "updating",
+  "tenure_years": 15.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N345",
+  "msisdn": "0530057649",
+  "cancel_day": -84,
+  "profile": "light",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-08"
+ },
+ {
+  "id": "N346",
+  "msisdn": "0561222726",
+  "cancel_day": -64,
+  "profile": "light",
+  "tenure_years": 13.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N347",
+  "msisdn": "0589610103",
+  "cancel_day": -59,
+  "profile": "light",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-03"
+ },
+ {
+  "id": "N348",
+  "msisdn": "0564840712",
+  "cancel_day": -55,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-07"
+ },
+ {
+  "id": "N349",
+  "msisdn": "0545680344",
+  "cancel_day": -46,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N350",
+  "msisdn": "0506060816",
+  "cancel_day": -82,
+  "profile": "updating",
+  "tenure_years": 13.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N351",
+  "msisdn": "0555736903",
+  "cancel_day": -55,
+  "profile": "clean",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-07"
+ },
+ {
+  "id": "N352",
+  "msisdn": "0539926305",
+  "cancel_day": -17,
+  "profile": "heavy",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-14"
+ },
+ {
+  "id": "N353",
+  "msisdn": "0533314932",
+  "cancel_day": -73,
+  "profile": "debt",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N354",
+  "msisdn": "0538740304",
+  "cancel_day": -35,
+  "profile": "updating",
+  "tenure_years": 17.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-27"
+ },
+ {
+  "id": "N355",
+  "msisdn": "0542569117",
+  "cancel_day": -89,
+  "profile": "debt",
+  "tenure_years": 12.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-03"
+ },
+ {
+  "id": "N356",
+  "msisdn": "0598613955",
+  "cancel_day": -95,
+  "profile": "clean",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N357",
+  "msisdn": "0553112953",
+  "cancel_day": -44,
+  "profile": "heavy",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-18"
+ },
+ {
+  "id": "N358",
+  "msisdn": "0544526786",
+  "cancel_day": -82,
+  "profile": "clean",
+  "tenure_years": 5.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N359",
+  "msisdn": "0550126529",
+  "cancel_day": -72,
+  "profile": "updating",
+  "tenure_years": 2.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-20"
+ },
+ {
+  "id": "N360",
+  "msisdn": "0594179170",
+  "cancel_day": -8,
+  "profile": "updating",
+  "tenure_years": 5.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N361",
+  "msisdn": "0563673530",
+  "cancel_day": -48,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-14"
+ },
+ {
+  "id": "N362",
+  "msisdn": "0533808274",
+  "cancel_day": -64,
+  "profile": "updating",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N363",
+  "msisdn": "0530464805",
+  "cancel_day": -72,
+  "profile": "light",
+  "tenure_years": 4.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-20"
+ },
+ {
+  "id": "N364",
+  "msisdn": "0535550000",
+  "cancel_day": -14,
+  "profile": "updating",
+  "tenure_years": 3.3,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N365",
+  "msisdn": "0550192405",
+  "cancel_day": -35,
+  "profile": "updating",
+  "tenure_years": 16.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-27"
+ },
+ {
+  "id": "N366",
+  "msisdn": "0555983835",
+  "cancel_day": -80,
+  "profile": "debt",
+  "tenure_years": 3.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-12"
+ },
+ {
+  "id": "N367",
+  "msisdn": "0591524350",
+  "cancel_day": -47,
+  "profile": "light",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N368",
+  "msisdn": "0582295482",
+  "cancel_day": -13,
+  "profile": "heavy",
+  "tenure_years": 4.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N369",
+  "msisdn": "0569198911",
+  "cancel_day": -99,
+  "profile": "heavy",
+  "tenure_years": 2.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N370",
+  "msisdn": "0539782612",
+  "cancel_day": -24,
+  "profile": "light",
+  "tenure_years": 15.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-07"
+ },
+ {
+  "id": "N371",
+  "msisdn": "0595746665",
+  "cancel_day": -39,
+  "profile": "debt",
+  "tenure_years": 5.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-23"
+ },
+ {
+  "id": "N372",
+  "msisdn": "0549888782",
+  "cancel_day": -30,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N373",
+  "msisdn": "0535715098",
+  "cancel_day": -62,
+  "profile": "heavy",
+  "tenure_years": 5.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-30"
+ },
+ {
+  "id": "N374",
+  "msisdn": "0508131799",
+  "cancel_day": -75,
+  "profile": "light",
+  "tenure_years": 8.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N375",
+  "msisdn": "0501587841",
+  "cancel_day": -30,
+  "profile": "light",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N376",
+  "msisdn": "0563775164",
+  "cancel_day": -77,
+  "profile": "updating",
+  "tenure_years": 13.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-15"
+ },
+ {
+  "id": "N377",
+  "msisdn": "0532004775",
+  "cancel_day": -73,
+  "profile": "updating",
+  "tenure_years": 1.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N378",
+  "msisdn": "0542140846",
+  "cancel_day": -31,
+  "profile": "light",
+  "tenure_years": 8.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-31"
+ },
+ {
+  "id": "N379",
+  "msisdn": "0530847307",
+  "cancel_day": -69,
+  "profile": "debt",
+  "tenure_years": 10.3,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-23"
+ },
+ {
+  "id": "N380",
+  "msisdn": "0595437751",
+  "cancel_day": -21,
+  "profile": "updating",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N381",
+  "msisdn": "0586990768",
+  "cancel_day": -6,
+  "profile": "heavy",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-25"
+ },
+ {
+  "id": "N382",
+  "msisdn": "0555399368",
+  "cancel_day": -56,
+  "profile": "debt",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-06"
+ },
+ {
+  "id": "N383",
+  "msisdn": "0583841503",
+  "cancel_day": -64,
+  "profile": "light",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N384",
+  "msisdn": "0540724974",
+  "cancel_day": -8,
+  "profile": "updating",
+  "tenure_years": 12.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N385",
+  "msisdn": "0563716423",
+  "cancel_day": -8,
+  "profile": "light",
+  "tenure_years": 10.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N386",
+  "msisdn": "0592473514",
+  "cancel_day": -22,
+  "profile": "updating",
+  "tenure_years": 2.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-09"
+ },
+ {
+  "id": "N387",
+  "msisdn": "0500007777",
+  "cancel_day": -76,
+  "profile": "updating",
+  "tenure_years": 12.2,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N388",
+  "msisdn": "0537390185",
+  "cancel_day": -54,
+  "profile": "updating",
+  "tenure_years": 5.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-08"
+ },
+ {
+  "id": "N389",
+  "msisdn": "0505470274",
+  "cancel_day": -90,
+  "profile": "heavy",
+  "tenure_years": 12.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-02"
+ },
+ {
+  "id": "N390",
+  "msisdn": "0568724159",
+  "cancel_day": -60,
+  "profile": "updating",
+  "tenure_years": 5.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-02"
+ },
+ {
+  "id": "N391",
+  "msisdn": "0531188936",
+  "cancel_day": -28,
+  "profile": "clean",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-03"
+ },
+ {
+  "id": "N392",
+  "msisdn": "0590359847",
+  "cancel_day": -30,
+  "profile": "light",
+  "tenure_years": 8.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N393",
+  "msisdn": "0540003853",
+  "cancel_day": -45,
+  "profile": "updating",
+  "tenure_years": 1.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-17"
+ },
+ {
+  "id": "N394",
+  "msisdn": "0557042072",
+  "cancel_day": -8,
+  "profile": "light",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-23"
+ },
+ {
+  "id": "N395",
+  "msisdn": "0540007777",
+  "cancel_day": -48,
+  "profile": "debt",
+  "tenure_years": 17.6,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-14"
+ },
+ {
+  "id": "N396",
+  "msisdn": "0535170517",
+  "cancel_day": -94,
+  "profile": "heavy",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-29"
+ },
+ {
+  "id": "N397",
+  "msisdn": "0598272470",
+  "cancel_day": -78,
+  "profile": "updating",
+  "tenure_years": 8.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-14"
+ },
+ {
+  "id": "N398",
+  "msisdn": "0566531025",
+  "cancel_day": -52,
+  "profile": "heavy",
+  "tenure_years": 3.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-10"
+ },
+ {
+  "id": "N399",
+  "msisdn": "0503907991",
+  "cancel_day": -73,
+  "profile": "debt",
+  "tenure_years": 5.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-19"
+ },
+ {
+  "id": "N400",
+  "msisdn": "0580762008",
+  "cancel_day": -15,
+  "profile": "clean",
+  "tenure_years": 5.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-16"
+ },
+ {
+  "id": "N401",
+  "msisdn": "0541352176",
+  "cancel_day": -46,
+  "profile": "debt",
+  "tenure_years": 1.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N402",
+  "msisdn": "0544254795",
+  "cancel_day": -94,
+  "profile": "light",
+  "tenure_years": 14.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-29"
+ },
+ {
+  "id": "N403",
+  "msisdn": "0545803617",
+  "cancel_day": -20,
+  "profile": "heavy",
+  "tenure_years": 4.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-11"
+ },
+ {
+  "id": "N404",
+  "msisdn": "0501792233",
+  "cancel_day": -85,
+  "profile": "updating",
+  "tenure_years": 5.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-07"
+ },
+ {
+  "id": "N405",
+  "msisdn": "0502808052",
+  "cancel_day": -56,
+  "profile": "heavy",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-06"
+ },
+ {
+  "id": "N406",
+  "msisdn": "0531110000",
+  "cancel_day": -88,
+  "profile": "updating",
+  "tenure_years": 0.3,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N407",
+  "msisdn": "0552147117",
+  "cancel_day": -53,
+  "profile": "debt",
+  "tenure_years": 17.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-09"
+ },
+ {
+  "id": "N408",
+  "msisdn": "0596859542",
+  "cancel_day": -87,
+  "profile": "heavy",
+  "tenure_years": 9.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N409",
+  "msisdn": "0599999999",
+  "cancel_day": -64,
+  "profile": "updating",
+  "tenure_years": 8.4,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N410",
+  "msisdn": "0537904686",
+  "cancel_day": -97,
+  "profile": "heavy",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-26"
+ },
+ {
+  "id": "N411",
+  "msisdn": "0500182274",
+  "cancel_day": -80,
+  "profile": "updating",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-12"
+ },
+ {
+  "id": "N412",
+  "msisdn": "0588399804",
+  "cancel_day": -56,
+  "profile": "clean",
+  "tenure_years": 16.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-06"
+ },
+ {
+  "id": "N413",
+  "msisdn": "0589566440",
+  "cancel_day": -89,
+  "profile": "debt",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-03"
+ },
+ {
+  "id": "N414",
+  "msisdn": "0536101586",
+  "cancel_day": -49,
+  "profile": "debt",
+  "tenure_years": 3.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-13"
+ },
+ {
+  "id": "N415",
+  "msisdn": "0565278002",
+  "cancel_day": -91,
+  "profile": "updating",
+  "tenure_years": 3.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-01"
+ },
+ {
+  "id": "N416",
+  "msisdn": "0546384498",
+  "cancel_day": -63,
+  "profile": "heavy",
+  "tenure_years": 9.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N417",
+  "msisdn": "0552921714",
+  "cancel_day": -62,
+  "profile": "light",
+  "tenure_years": 9.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-30"
+ },
+ {
+  "id": "N418",
+  "msisdn": "0554440000",
+  "cancel_day": -19,
+  "profile": "heavy",
+  "tenure_years": 1.8,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-12"
+ },
+ {
+  "id": "N419",
+  "msisdn": "0593668401",
+  "cancel_day": -88,
+  "profile": "heavy",
+  "tenure_years": 7.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N420",
+  "msisdn": "0561270012",
+  "cancel_day": -45,
+  "profile": "light",
+  "tenure_years": 4.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-17"
+ },
+ {
+  "id": "N421",
+  "msisdn": "0582220000",
+  "cancel_day": -84,
+  "profile": "heavy",
+  "tenure_years": 2.9,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-08"
+ },
+ {
+  "id": "N422",
+  "msisdn": "0569395736",
+  "cancel_day": -44,
+  "profile": "debt",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-18"
+ },
+ {
+  "id": "N423",
+  "msisdn": "0557596456",
+  "cancel_day": -50,
+  "profile": "updating",
+  "tenure_years": 9.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-12"
+ },
+ {
+  "id": "N424",
+  "msisdn": "0561111111",
+  "cancel_day": -78,
+  "profile": "updating",
+  "tenure_years": 15.0,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-14"
+ },
+ {
+  "id": "N425",
+  "msisdn": "0548697525",
+  "cancel_day": -66,
+  "profile": "debt",
+  "tenure_years": 2.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-26"
+ },
+ {
+  "id": "N426",
+  "msisdn": "0569567632",
+  "cancel_day": -99,
+  "profile": "updating",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-24"
+ },
+ {
+  "id": "N427",
+  "msisdn": "0589791681",
+  "cancel_day": -81,
+  "profile": "light",
+  "tenure_years": 9.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N428",
+  "msisdn": "0532032490",
+  "cancel_day": -23,
+  "profile": "updating",
+  "tenure_years": 1.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-08"
+ },
+ {
+  "id": "N429",
+  "msisdn": "0505792672",
+  "cancel_day": -22,
+  "profile": "heavy",
+  "tenure_years": 6.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-09"
+ },
+ {
+  "id": "N430",
+  "msisdn": "0568763266",
+  "cancel_day": -76,
+  "profile": "heavy",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N431",
+  "msisdn": "0505232404",
+  "cancel_day": -27,
+  "profile": "clean",
+  "tenure_years": 8.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-04"
+ },
+ {
+  "id": "N432",
+  "msisdn": "0565374394",
+  "cancel_day": -70,
+  "profile": "light",
+  "tenure_years": 1.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-22"
+ },
+ {
+  "id": "N433",
+  "msisdn": "0506467293",
+  "cancel_day": -9,
+  "profile": "updating",
+  "tenure_years": 1.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-22"
+ },
+ {
+  "id": "N434",
+  "msisdn": "0558910095",
+  "cancel_day": -63,
+  "profile": "clean",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N435",
+  "msisdn": "0556504321",
+  "cancel_day": -64,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N436",
+  "msisdn": "0552057310",
+  "cancel_day": -25,
+  "profile": "heavy",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-06"
+ },
+ {
+  "id": "N437",
+  "msisdn": "0591270299",
+  "cancel_day": -76,
+  "profile": "updating",
+  "tenure_years": 12.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N438",
+  "msisdn": "0565105719",
+  "cancel_day": -63,
+  "profile": "clean",
+  "tenure_years": 12.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N439",
+  "msisdn": "0535380691",
+  "cancel_day": -96,
+  "profile": "debt",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-03-27"
+ },
+ {
+  "id": "N440",
+  "msisdn": "0553158727",
+  "cancel_day": -81,
+  "profile": "updating",
+  "tenure_years": 4.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N441",
+  "msisdn": "0590003333",
+  "cancel_day": -5,
+  "profile": "updating",
+  "tenure_years": 1.8,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-26"
+ },
+ {
+  "id": "N442",
+  "msisdn": "0582275816",
+  "cancel_day": -23,
+  "profile": "heavy",
+  "tenure_years": 4.0,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-08"
+ },
+ {
+  "id": "N443",
+  "msisdn": "0507661176",
+  "cancel_day": -40,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-22"
+ },
+ {
+  "id": "N444",
+  "msisdn": "0592754220",
+  "cancel_day": -75,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N445",
+  "msisdn": "0536210833",
+  "cancel_day": -63,
+  "profile": "light",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-29"
+ },
+ {
+  "id": "N446",
+  "msisdn": "0546220013",
+  "cancel_day": -81,
+  "profile": "clean",
+  "tenure_years": 11.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N447",
+  "msisdn": "0595602475",
+  "cancel_day": -94,
+  "profile": "updating",
+  "tenure_years": 9.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-29"
+ },
+ {
+  "id": "N448",
+  "msisdn": "0584440000",
+  "cancel_day": -83,
+  "profile": "clean",
+  "tenure_years": 16.6,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-09"
+ },
+ {
+  "id": "N449",
+  "msisdn": "0593678469",
+  "cancel_day": -19,
+  "profile": "heavy",
+  "tenure_years": 3.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-12"
+ },
+ {
+  "id": "N450",
+  "msisdn": "0507415743",
+  "cancel_day": -95,
+  "profile": "heavy",
+  "tenure_years": 4.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-28"
+ },
+ {
+  "id": "N451",
+  "msisdn": "0541257827",
+  "cancel_day": -21,
+  "profile": "debt",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N452",
+  "msisdn": "0584326544",
+  "cancel_day": -17,
+  "profile": "heavy",
+  "tenure_years": 4.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-14"
+ },
+ {
+  "id": "N453",
+  "msisdn": "0502793366",
+  "cancel_day": -45,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-17"
+ },
+ {
+  "id": "N454",
+  "msisdn": "0598433140",
+  "cancel_day": -62,
+  "profile": "updating",
+  "tenure_years": 8.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-30"
+ },
+ {
+  "id": "N455",
+  "msisdn": "0544245017",
+  "cancel_day": -47,
+  "profile": "updating",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-15"
+ },
+ {
+  "id": "N456",
+  "msisdn": "0547770000",
+  "cancel_day": -43,
+  "profile": "clean",
+  "tenure_years": 17.1,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-19"
+ },
+ {
+  "id": "N457",
+  "msisdn": "0559352017",
+  "cancel_day": -29,
+  "profile": "light",
+  "tenure_years": 12.6,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-02"
+ },
+ {
+  "id": "N458",
+  "msisdn": "0537988602",
+  "cancel_day": -65,
+  "profile": "clean",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-27"
+ },
+ {
+  "id": "N459",
+  "msisdn": "0599124764",
+  "cancel_day": -18,
+  "profile": "heavy",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N460",
+  "msisdn": "0564515709",
+  "cancel_day": -90,
+  "profile": "heavy",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-02"
+ },
+ {
+  "id": "N461",
+  "msisdn": "0538765780",
+  "cancel_day": -46,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-16"
+ },
+ {
+  "id": "N462",
+  "msisdn": "0549410584",
+  "cancel_day": -72,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-20"
+ },
+ {
+  "id": "N463",
+  "msisdn": "0563333333",
+  "cancel_day": -40,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-22"
+ },
+ {
+  "id": "N464",
+  "msisdn": "0566845943",
+  "cancel_day": -50,
+  "profile": "light",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-12"
+ },
+ {
+  "id": "N465",
+  "msisdn": "0590009999",
+  "cancel_day": -68,
+  "profile": "heavy",
+  "tenure_years": 5.9,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-24"
+ },
+ {
+  "id": "N466",
+  "msisdn": "0557748969",
+  "cancel_day": -21,
+  "profile": "updating",
+  "tenure_years": 0.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N467",
+  "msisdn": "0593880980",
+  "cancel_day": -6,
+  "profile": "updating",
+  "tenure_years": 14.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-25"
+ },
+ {
+  "id": "N468",
+  "msisdn": "0597440446",
+  "cancel_day": -21,
+  "profile": "light",
+  "tenure_years": 12.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N469",
+  "msisdn": "0530996352",
+  "cancel_day": -14,
+  "profile": "heavy",
+  "tenure_years": 9.5,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-17"
+ },
+ {
+  "id": "N470",
+  "msisdn": "0563836808",
+  "cancel_day": -85,
+  "profile": "heavy",
+  "tenure_years": 9.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-07"
+ },
+ {
+  "id": "N471",
+  "msisdn": "0533641089",
+  "cancel_day": -21,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-10"
+ },
+ {
+  "id": "N472",
+  "msisdn": "0582795649",
+  "cancel_day": -81,
+  "profile": "clean",
+  "tenure_years": 3.7,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-11"
+ },
+ {
+  "id": "N473",
+  "msisdn": "0541454575",
+  "cancel_day": -5,
+  "profile": "updating",
+  "tenure_years": 17.2,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-26"
+ },
+ {
+  "id": "N474",
+  "msisdn": "0592220000",
+  "cancel_day": -40,
+  "profile": "light",
+  "tenure_years": 0.4,
+  "premium": true,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-22"
+ },
+ {
+  "id": "N475",
+  "msisdn": "0549739217",
+  "cancel_day": -80,
+  "profile": "clean",
+  "tenure_years": 10.7,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-12"
+ },
+ {
+  "id": "N476",
+  "msisdn": "0551917758",
+  "cancel_day": -91,
+  "profile": "light",
+  "tenure_years": 0.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-01"
+ },
+ {
+  "id": "N477",
+  "msisdn": "0506198532",
+  "cancel_day": -82,
+  "profile": "heavy",
+  "tenure_years": 0.8,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-10"
+ },
+ {
+  "id": "N478",
+  "msisdn": "0532452493",
+  "cancel_day": -9,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-22"
+ },
+ {
+  "id": "N479",
+  "msisdn": "0541110000",
+  "cancel_day": -88,
+  "profile": "updating",
+  "tenure_years": 16.5,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-04"
+ },
+ {
+  "id": "N480",
+  "msisdn": "0507998547",
+  "cancel_day": -58,
+  "profile": "light",
+  "tenure_years": 1.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-04"
+ },
+ {
+  "id": "N481",
+  "msisdn": "0556331158",
+  "cancel_day": -31,
+  "profile": "light",
+  "tenure_years": 8.5,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-31"
+ },
+ {
+  "id": "N482",
+  "msisdn": "0502659026",
+  "cancel_day": -89,
+  "profile": "light",
+  "tenure_years": 7.9,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-03"
+ },
+ {
+  "id": "N483",
+  "msisdn": "0557728943",
+  "cancel_day": -13,
+  "profile": "light",
+  "tenure_years": 4.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-18"
+ },
+ {
+  "id": "N484",
+  "msisdn": "0551750278",
+  "cancel_day": -87,
+  "profile": "light",
+  "tenure_years": 2.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-05"
+ },
+ {
+  "id": "N485",
+  "msisdn": "0549990000",
+  "cancel_day": -75,
+  "profile": "updating",
+  "tenure_years": 3.8,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-17"
+ },
+ {
+  "id": "N486",
+  "msisdn": "0580918382",
+  "cancel_day": -92,
+  "profile": "debt",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-31"
+ },
+ {
+  "id": "N487",
+  "msisdn": "0593933669",
+  "cancel_day": -6,
+  "profile": "light",
+  "tenure_years": 5.1,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-25"
+ },
+ {
+  "id": "N488",
+  "msisdn": "0548076904",
+  "cancel_day": -31,
+  "profile": "updating",
+  "tenure_years": 2.9,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-31"
+ },
+ {
+  "id": "N489",
+  "msisdn": "0544997735",
+  "cancel_day": -76,
+  "profile": "updating",
+  "tenure_years": 6.6,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-04-16"
+ },
+ {
+  "id": "N490",
+  "msisdn": "0503904352",
+  "cancel_day": -54,
+  "profile": "updating",
+  "tenure_years": 1.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-08"
+ },
+ {
+  "id": "N491",
+  "msisdn": "0595550000",
+  "cancel_day": -64,
+  "profile": "updating",
+  "tenure_years": 9.4,
+  "premium": true,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-28"
+ },
+ {
+  "id": "N492",
+  "msisdn": "0560851412",
+  "cancel_day": -83,
+  "profile": "heavy",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-09"
+ },
+ {
+  "id": "N493",
+  "msisdn": "0545046784",
+  "cancel_day": -16,
+  "profile": "debt",
+  "tenure_years": 7.4,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-15"
+ },
+ {
+  "id": "N494",
+  "msisdn": "0507670440",
+  "cancel_day": -18,
+  "profile": "updating",
+  "tenure_years": 0.4,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-06-13"
+ },
+ {
+  "id": "N495",
+  "msisdn": "0542543890",
+  "cancel_day": -68,
+  "profile": "light",
+  "tenure_years": 4.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-04-24"
+ },
+ {
+  "id": "N496",
+  "msisdn": "0568862264",
+  "cancel_day": -52,
+  "profile": "heavy",
+  "tenure_years": 7.0,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-05-10"
+ },
+ {
+  "id": "N497",
+  "msisdn": "0554158030",
+  "cancel_day": -30,
+  "profile": "heavy",
+  "tenure_years": 0.3,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-06-01"
+ },
+ {
+  "id": "N498",
+  "msisdn": "0549145118",
+  "cancel_day": -93,
+  "profile": "heavy",
+  "tenure_years": 14.2,
+  "premium": false,
+  "plan": "prepaid",
+  "cancel_date": "2026-03-30"
+ },
+ {
+  "id": "N499",
+  "msisdn": "0595560652",
+  "cancel_day": -44,
+  "profile": "updating",
+  "tenure_years": 1.1,
+  "premium": false,
+  "plan": "postpaid",
+  "cancel_date": "2026-05-18"
+ }
+]

@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CleanLine</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header id="hdr"></header>
+<main>
+  <div class="phead" id="phead"><div><h1 id="pTitle" data-i18n="p_pool"></h1><p id="pSub" data-i18n="p_pool_s"></p></div><span class="tag" data-i18n="demo_tag"></span></div>
+  <section class="card ctl">
+    <div class="row">
+      <button id="play" class="primary" data-i18n="play"></button>
+      <strong id="dayLabel" class="dayl"></strong>
+      <input id="day" type="range" min="0" max="200" value="0">
+      <span id="simClock" class="sim-clock ltr"></span>
+      <button id="auto" class="toggle" data-i18n="auto_off"></button>
+      <button id="stream" class="toggle" data-i18n="stream"></button>
+      <select id="speed" title="Speed"><option value="1">1 h/s</option><option value="2">2 h/s</option><option value="6" selected>6 h/s</option><option value="12">12 h/s</option></select>
+      <button id="scene" data-i18n="scene"></button>
+      <button id="reset" data-i18n="reset"></button>
+    </div>
+  </section>
+
+  <div id="tab-pool">
+    <div class="steps">
+      <div class="step"><b data-i18n="step1"></b><span class="muted" data-i18n="step1d"></span></div>
+      <div class="step"><b data-i18n="step2"></b><span class="muted" data-i18n="step2d"></span></div>
+      <div class="step"><b data-i18n="step3"></b><span class="muted" data-i18n="step3d"></span></div>
+      <div class="step"><b data-i18n="step4"></b><span class="muted" data-i18n="step4d"></span></div>
+    </div>
+    <div class="kpis" id="poolKpis"></div>
+
+    <section class="card">
+      <div class="filters">
+        <input id="fQ" type="text" data-i18n-ph="f_search">
+        <select id="fStatus"></select>
+        <select id="fCat"></select>
+        <select id="fProfile"></select>
+        <label><input id="fPrem" type="checkbox"><span data-i18n="f_premium"></span></label>
+        <select id="fTen"></select>
+        <label><span data-i18n="f_from"></span><input id="fFrom" type="date"></label>
+        <label><span data-i18n="f_to"></span><input id="fTo" type="date"></label>
+        <button id="fClear" class="small" data-i18n="f_clear"></button>
+      </div>
+      <div id="chips" class="chips"></div>
+      <div class="legend">
+        <span><i style="background:var(--red)"></i><span id="lgRed"></span></span>
+        <span><i style="background:var(--amber)"></i><span data-i18n="st_amber"></span></span>
+        <span><i style="background:var(--blue)"></i><span data-i18n="st_review"></span></span>
+        <span><i style="background:var(--green)"></i><span id="lgGreen"></span></span>
+        <span data-i18n="legend"></span>
+        <b id="shown"></b>
+        <span class="viewtog"><button id="vGrid" class="small on" data-i18n="v_grid"></button><button id="vTbl" class="small" data-i18n="v_table"></button></span>
+      </div>
+      <div class="poolwrap" id="poolWrap"><div id="grid" class="grid"></div><div id="tblWrap" hidden></div></div>
+    </section>
+
+    <section class="card try">
+      <strong data-i18n="try_h"></strong> <span class="muted" data-i18n="try_note"></span>
+      <div class="row" style="margin-top:8px">
+        <input id="trySender" type="text" placeholder="Sender ID, e.g. Tahseel-Riyadh" style="flex:1;min-width:180px" value="Khusoomat-KSA">
+        <select id="tryType"><option value="alphanumeric">Registered name</option><option value="mobile">Mobile 05…</option>
+          <option value="landline">Landline 01…</option><option value="unified">9200 call centre</option></select>
+        <label>SMS <input id="trySms" type="number" value="4" min="0" style="width:64px"></label>
+        <label>Calls <input id="tryCalls" type="number" value="0" min="0" style="width:64px"></label>
+        <button id="tryBtn" class="primary" data-i18n="classify"></button>
+      </div>
+      <div class="presets" id="presets"></div>
+      <div id="tryOut"></div>
+    </section>
+  </div>
+
+  <div id="tab-analysis" hidden>
+    <div class="kpis" id="anKpis"></div>
+    <div class="agrid">
+      <section class="card">
+        <div class="feedhead"><h3 style="margin:0" data-i18n="feed_h"></h3><span id="feedCount" class="badge"></span></div>
+        <div id="feed" class="feed"><div id="feedHint" class="muted" data-i18n="feed_hint"></div></div>
+      </section>
+      <div class="charts">
+        <section class="card"><h3 data-i18n="c_time"></h3><div class="cbox"><canvas id="chTime"></canvas></div></section>
+        <section class="card"><h3 data-i18n="c_score"></h3><div class="cbox"><canvas id="chScore"></canvas></div></section>
+        <section class="card"><h3 data-i18n="c_funnel"></h3><div class="cbox"><canvas id="chFunnel"></canvas></div></section>
+        <section class="card"><h3 data-i18n="c_cat"></h3><div class="cbox"><canvas id="chCat"></canvas></div></section>
+        <section class="card"><h3 data-i18n="c_notice"></h3><div class="cbox"><canvas id="chNotice"></canvas></div><div id="capNotice" class="cap"></div></section>
+        <section class="card"><h3 data-i18n="c_days"></h3><div class="cbox"><canvas id="chDays"></canvas></div><div id="capDays" class="cap"></div></section>
+      </div>
+    </div>
+    <section class="card insight" style="margin-bottom:12px">
+      <div class="row"><h3 style="margin:0" data-i18n="insight_h"></h3><button id="insightBtn" class="primary" data-i18n="insight_btn"></button>
+        <span class="muted" data-i18n="insight_note"></span><span id="insightBadge"></span></div>
+      <div id="insightOut"></div>
+    </section>
+    <section class="card" id="roi"></section>
+  </div>
+  <footer data-i18n="footer"></footer>
+</main>
+
+<aside id="drawer" class="drawer" aria-hidden="true">
+  <div class="dhead"><strong id="dtitle" class="ltr"></strong><button id="dclose" class="small" title="Esc">✕</button></div>
+  <div id="dbody" class="dbody"></div>
+</aside>
+<div id="sceneBar" class="scene"></div>
+<script src="/static/common.js"></script>
+<script src="/static/app.js"></script>
+<script src="/static/chat.js"></script>
+</body>
+</html>

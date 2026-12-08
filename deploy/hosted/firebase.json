@@ -1,0 +1,20 @@
+{
+  "hosting": {
+    "site": "number-guard-demo-c1",
+    "public": "public",
+    "ignore": [
+      "**/.*"
+    ],
+    "cleanUrls": true,
+    "rewrites": [
+      {
+        "source": "/analysis",
+        "destination": "/index.html"
+      },
+      {
+        "source": "/shop",
+        "destination": "/shop.html"
+      }
+    ]
+  }
+}

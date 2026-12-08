@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Choose your number · اختر رقمك</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header id="hdr"></header>
+<main>
+  <div class="phead"><div><h1 data-i18n="p_shop"></h1><p data-i18n="p_shop_s"></p></div><span class="tag" data-i18n="demo_tag"></span></div>
+  <div class="shop-hero">
+    <h2 data-i18n="hero1"></h2>
+    <div data-i18n="hero2"></div>
+    <div class="ar" style="margin-top:6px">كل رقم مضمون نظيف: لا إعلانات ولا تسويق هاتفي ولا اتصالات تحصيل تخص المالك السابق.</div>
+  </div>
+  <div class="row card" style="margin-bottom:14px">
+    <strong id="dayLabel" class="dayl"></strong>
+    <input id="day" type="range" min="0" max="200" value="0" style="flex:1;min-width:200px">
+    <span id="held" class="muted"></span>
+  </div>
+  <div id="shop" class="shop-grid"></div>
+  <div style="text-align:center;margin-top:14px"><button id="more" class="primary" hidden data-i18n="more"></button></div>
+  <footer data-i18n="footer"></footer>
+</main>
+<script src="/static/common.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+let DATA = null, shown = 60, date = "";
+const reserved = new Set();
+function render() {
+  if (!DATA) return;
+  const day = Number($("day").value);
+  $("dayLabel").textContent = t("day", day, date);
+  $("held").textContent = t("on_sale", DATA.for_sale.length, DATA.held_back);
+  const list = DATA.for_sale.slice(0, shown);
+  $("shop").innerHTML = list.map(n => `
+    <div class="sim"><div class="num ltr">${fmtNum(n.msisdn)} ${n.premium ? "★" : ""}</div>
+      <div class="guarantee">${t("guar", n.score, n.quarantine_days)}</div>
+      <button class="primary" data-id="${n.id}" ${reserved.has(n.id) ? "disabled" : ""}>${t(reserved.has(n.id) ? "reserved" : "choose")}</button></div>`).join("")
+    || `<div class="muted">${t("none_clean")}</div>`;
+  $("more").hidden = DATA.for_sale.length <= shown;
+}
+async function refresh() {
+  const day = Number($("day").value); setDay(day);
+  DATA = await api(`/api/shop?day=${day}`);
+  try { date = (await api(`/api/pool?day=${day}`)).date; } catch (e) {}
+  render();
+}
+function onLang() { render(); }
+(async () => {
+  renderHeader("shop");
+  await loadConfig(); updateEngine(CFG.engine);
+  $("day").max = CFG.demo_days; $("day").value = getDay();
+  let tm = null; $("day").oninput = () => { clearTimeout(tm); $("dayLabel").textContent = t("day", $("day").value, date); tm = setTimeout(refresh, 120); };
+  $("shop").onclick = e => { const b = e.target.closest("button[data-id]"); if (!b) return; reserved.add(b.dataset.id); b.textContent = t("reserved"); b.disabled = true; };
+  $("more").onclick = () => { shown += 60; render(); };
+  applyI18n(document);
+  await refresh();
+  setInterval(refreshEngine, 8000);
+})();
+</script>
+</body>
+</html>

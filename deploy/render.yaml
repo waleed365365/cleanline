@@ -1,0 +1,14 @@
+# Render blueprint (free web service). Not deployed by the build: the team deploys from its own account.
+services:
+  - type: web
+    name: number-guard
+    runtime: docker
+    plan: free
+    dockerfilePath: ./deploy/Dockerfile
+    dockerContext: .
+    healthCheckPath: /api/ai/status
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false          # set it in the Render dashboard; leave empty to run on offline rules
+      - key: GUARD_USE_CLAUDE
+        value: "1"
